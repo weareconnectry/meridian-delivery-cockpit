@@ -7,7 +7,7 @@ The Salesforce delivery methodology of the AI Delivery Engine, served centrally 
 In Claude Code / Cowork:
 
 ```
-/plugin marketplace add FabianACN2026/ai-delivery-engine-plugin
+/plugin marketplace add weareconnectry/ai-delivery-engine-plugin
 /plugin install ai-delivery-engine@ai-delivery-engine-marketplace
 ```
 
