@@ -7,8 +7,8 @@ The Salesforce delivery methodology of the AI Delivery Engine, served centrally 
 In Claude Code / Cowork:
 
 ```
-/plugin marketplace add weareconnectry/ai-delivery-engine-plugin
-/plugin install ai-delivery-engine@ai-delivery-engine-marketplace
+/plugin marketplace add weareconnectry/sf-delivery-cockpit
+/plugin install sf-delivery-cockpit@sf-delivery-cockpit
 ```
 
 The plugin auto-connects the delivery-cockpit MCP server and registers four agents (delivery-lead, architect, developer, qa) plus three skills (/configure-engagement, /my-day, /work-story).
