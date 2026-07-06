@@ -20,7 +20,7 @@
   "mcpServers": {
     "delivery-cockpit": {
       "type": "http",
-      "url": "https://bot.connectry.io/axa-cockpit/mcp"
+      "url": "https://delivery-cockpit.connectry.io/mcp"
     }
   }
 }
