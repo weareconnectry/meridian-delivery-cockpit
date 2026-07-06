@@ -1,0 +1,13 @@
+{
+  "name": "ai-delivery-engine-marketplace",
+  "owner": {
+    "name": "Fabian Goetzens"
+  },
+  "plugins": [
+    {
+      "name": "ai-delivery-engine",
+      "source": "./",
+      "description": "AI Delivery Engine, an Accenture accelerator: the Salesforce delivery methodology served centrally via MCP with a live delivery cockpit."
+    }
+  ]
+}
