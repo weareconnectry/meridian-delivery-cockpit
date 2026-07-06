@@ -1,11 +1,11 @@
 {
-  "name": "delivery-cockpit",
+  "name": "horizon-cockpit",
   "owner": {
     "name": "Fabian Goetzens"
   },
   "plugins": [
     {
-      "name": "delivery-cockpit",
+      "name": "horizon-cockpit",
       "source": "./",
       "description": "AI Delivery Engine, an Accenture accelerator: the Salesforce delivery methodology served centrally via MCP with a live delivery cockpit."
     }
