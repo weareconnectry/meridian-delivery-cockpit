@@ -1,7 +1,7 @@
 {
   "name": "horizon-cockpit",
-  "displayName": "Horizon Delivery Cockpit",
-  "version": "2.1.0",
+  "displayName": "Delivery Cockpit",
+  "version": "2.1.1",
   "description": "AI Delivery Engine, an Accenture accelerator: the Salesforce delivery methodology served centrally via MCP with a live delivery cockpit. Configures an engagement from a manifest, briefs each team member by role, executes stories ticket-gated through quality gates, and writes evidence back to Jira and the client org. Use when a delivery lead or developer asks for the delivery cockpit, their priorities, team status, the backlog, or to work a story.",
   "author": {
     "name": "Accenture",
