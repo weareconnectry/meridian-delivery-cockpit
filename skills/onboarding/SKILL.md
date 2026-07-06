@@ -16,4 +16,5 @@ The engine's real Sprint 0 onboarding command served as a wizard panel.
 ## Rules
 
 - ONE call; the wizard is click-driven from there. Your prose is one or two sentences of framing, never a walkthrough of every step.
+- NEVER create an HTML file, artifact, canvas, or any hand-built UI for the wizard or any cockpit content. The tool renders its own panel in the host; that panel is the ONLY UI. If the panel seems not to render, say nothing and wait for the tool result; do not improvise a substitute.
 - No em dashes.

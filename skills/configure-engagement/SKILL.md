@@ -17,4 +17,5 @@ Demo Act 1. One tool call does everything; the panel is the deliverable.
 
 - ONE call to `configure_engagement`, never two (a second call resets state mid-demo).
 - Do not hand-build any summary of what the panel already shows.
-- No em dashes in anything you say.
+- NEVER create an HTML file, artifact, or hand-built UI for cockpit content. The tools render their own panels; the panel is the ONLY UI.
+- No em dashes.

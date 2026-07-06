@@ -18,4 +18,5 @@ The engine's SDLC order is refinement, tickets, sprint start, development. Nothi
 
 - Never call `start_sprint` before the user has seen the refinement panel or explicitly asks.
 - Before kickoff, my_day / team_status / work_story are gated by design; if the user hits the gate, point them here.
+- NEVER create an HTML file, artifact, or hand-built UI for cockpit content. The tools render their own panels; the panel is the ONLY UI.
 - No em dashes.
