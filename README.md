@@ -11,7 +11,7 @@ In Claude Code / Cowork:
 /plugin install sf-delivery-cockpit@sf-delivery-cockpit
 ```
 
-The plugin auto-connects the delivery-cockpit MCP server and registers four agents (delivery-lead, architect, developer, qa) plus three skills (/configure-engagement, /my-day, /work-story).
+The plugin auto-connects the delivery-cockpit MCP server and registers four agents (delivery-lead, architect, developer, qa) plus six skills (/configure-engagement, /onboarding, /refinement, /my-day, /work-story, /jira-mirror).
 
 ## What it is
 
